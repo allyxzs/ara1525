@@ -1,0 +1,1 @@
+export const DEMO_INPUT = {"payerIncome": 8000, "otherIncome": 5000, "children": 2, "housing": 1200, "food": 900, "school": 1100, "health": 450, "transport": 300, "otherExpenses": 250, "custodySharePayerPct": 30, "directPayments": 400};
